@@ -1,4 +1,20 @@
 # ZENTRA MOBILE — Sales & Inventory Analysis
+## Dashboard Preview
+
+### 1. Sales Performance Analysis
+![Sales Performance](Dashboard_Screenshots/01_Sales_Analysis.png)
+
+### 2. Employee Performance Analysis
+![Employee Performance](Dashboard_Screenshots/02_Employee_Analysis.png)
+
+### 3. Inventory & Stock Movement
+![Inventory Analysis](Dashboard_Screenshots/03_Inventory_Analysis.png)
+
+### 4. Customer Analysis
+![Customer Analysis](Dashboard_Screenshots/04_Customer_Analysis.png)
+
+### 5. Management Summary
+![Management Summary](Dashboard_Screenshots/05_Management_Summary.png)
 
 ## Project Overview
 
